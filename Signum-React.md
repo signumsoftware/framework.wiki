@@ -2,11 +2,11 @@
 
 The future (or present?) of web development is _Single Page Applications_ and **React**, from Facebook, looks like the most promising alternative. 
 
-What we like about SPA: 
+What I like about SPA: 
 * Fast and fluid UI
 * Client code is more understandable, because you're sending (JSON) entities back and forth, not pieces of HTML. 
 
-What we like about React: 
+What I like about React: 
 
 * It's small an unopinionated, reducing the surface of conflict with Signum Framework. 
 * There are less things to learn because the templating engine is Javascript. It's also super-expressive since the updates are just re-draws.
@@ -17,78 +17,149 @@ React promotes a unidirectional model-to-view binding and then use old-school ev
 
 The default way in order to tell React when the view has changed is to use [`setState`](https://facebook.github.io/react/docs/component-api.html#setstate) and primitive types. This will work for many cases but not for binding big entity graphs. Fortunately `forceUpdate` is also available for this options.  
 
-Moving to react is going to take some work. Any help will be appreciated. 
+## Early Example
 
-Here are the foreseen tasks:
+### Using C#/Asp.Net MVC/Razor (old)
+```C#
+@using Signum.Entities.Basics
+@using (var e = Html.TypeContext<ExceptionEntity>())
+{
+    e.LabelColumns = new BsColumn(4);
+    <div class="row">
+        <div class="col-sm-6">
+            @Html.ValueLine(e, f => f.Environment)
+            @Html.ValueLine(e, f => f.CreationDate, vl => vl.UnitText = e.Value.CreationDate.ToUserInterface().ToAgoString())
+            @Html.EntityLine(e, f => f.User)
+            @Html.ValueLine(e, f => f.Version)
+            @Html.ValueLine(e, f => f.ThreadId)
+            @Html.ValueLine(e, f => f.MachineName)
+            @Html.ValueLine(e, f => f.ApplicationName)
+        </div>
+        <div class="col-sm-6">
+            @Html.ValueLine(e, f => f.ActionName)
+            @Html.ValueLine(e, f => f.ControllerName)
+            @Html.ValueLine(e, f => f.UserHostAddress)
+            @Html.ValueLine(e, f => f.UserHostName)
+            @Html.ValueLine(e, f => f.UserAgent, vl => vl.ValueLineType = ValueLineType.TextArea)
+        </div>
+    </div>
+    e.LabelColumns = new BsColumn(2);
+    @Html.ValueLine(e, f => f.RequestUrl)
+    @Html.ValueLine(e, f => f.UrlReferer)
+}
+```
+
+### Using TypeScript/JSX/React (new)
+```JSX
+/// <reference path="../../framework/signum.react/typings/react/react.d.ts" />
+
+import * as React from 'react'
+import { Basics } from 'framework/signum.react/Scripts/Signum.Entities'
+import { EntityComponent, ValueLine, EntityLine, ValueLineType } from 'framework/signum.react/Scripts/Lines'
+
+export class Exception extends EntityComponent<Basics.ExceptionEntity> {
+    render() {
+        var e = this.subContext(a=> a, { labelColumns: { sm: 4 } });
+        return (
+<div>
+    <div className="row">
+        <div className="col-sm-6">
+            <ValueLine ctx={e.subCtx(f => f.environment) } />
+            <ValueLine ctx={e.subCtx(f => f.creationDate) }
+                unitText={this.value.creationDate.toUserInterface().toAgoString() } />
+            <EntityLine ctx={e.subCtx(f => f.user) } />
+            <ValueLine ctx={e.subCtx(f => f.version) } />
+            <ValueLine ctx={e.subCtx(f => f.threadId) } />
+            <ValueLine ctx={e.subCtx(f => f.machineName) } />
+            <ValueLine ctx={e.subCtx(f => f.applicationName) } />
+        </div>
+        <div className="col-sm-6">
+            <ValueLine ctx={e.subCtx(f => f.actionName) } />
+            <ValueLine ctx={e.subCtx(f => f.controllerName) } />
+            <ValueLine ctx={e.subCtx(f => f.userHostAddress) } />
+            <ValueLine ctx={e.subCtx(f => f.userHostName) } />
+            <ValueLine ctx={e.subCtx(f => f.userAgent) } valueLineType={ValueLineType.TextArea} />
+            </div>
+        </div>
+    <ValueLine ctx={this.subContext(f => f.requestUrl) } />
+    <ValueLine ctx={this.subContext(f => f.urlReferer) } />
+</div>);
+    }
+}
+```
+
+## Remaining tasks
+
+At least for me, it's clear that the new UI with react is the way forward, but re-implementing everything is not going to be easy. Any help will be appreciated :smiley: 
 
 ### Framework:
 
 * [x] Create entity proxies in Typescript using T4
-   * [ ] Consider splitting files per namespace instead of assembly
+ * [ ] Consider splitting files per namespace instead of assembly
 * [ ] Serialize/deserialize entities in JSON using Json.Net
-   * [ ] Mappings needed?
+ * [ ] Mappings needed?
 
 * [ ] Expose entities metadata to TypeScript (Types, Translations, UI Permissions)
-  * [ ] Web.Api controllers
-  * [ ] TypeScript classes
+ * [ ] Web.Api controllers
+ * [ ] TypeScript classes
 * [x] TypeContext and EntityComponent
-  * [ ] Solution for ViewOverrides
+ * [ ] Solution for ViewOverrides
 * [ ] EntityLines
-   * [ ] ValueLine
-   * [ ] EntityLine
-   * [ ] EntityCombo
-   * [ ] EntityList
-   * [ ] EntityStrip
-   * [ ] EntityRepeater
-   * [ ] EntityCheckBoxList
+ * [ ] ValueLine
+ * [ ] EntityLine
+ * [ ] EntityCombo
+ * [ ] EntityList
+ * [ ] EntityStrip
+ * [ ] EntityRepeater
+ * [ ] EntityCheckBoxList
 
 * [ ] Tabs
 
 * [ ] Operations
-   * [ ] Construct
-   * [ ] ConstructFrom
-   * [ ] ConstructFromMany
-   * [ ] Exceute
-   * [ ] Delete
+ * [ ] Construct
+ * [ ] ConstructFrom
+ * [ ] ConstructFromMany
+ * [ ] Exceute
+ * [ ] Delete
 
 * [ ] DynamicQueries
-  * [ ] TypeScript definitions (FindOptions, ResultTable, QueryToken, etc...)
-  * [ ] Create Web.Api controllers
-  * [ ] QueryTokenBuilder
-  * [ ] FilterBuilder
-  * [ ] SearchControl
-    *  [ ] Pagination
-    *  [ ] Add/remove/rename columns
-    *  [ ] Column/row styling
-  * [ ] CountSearchControl
+ * [ ] TypeScript definitions (FindOptions, ResultTable, QueryToken, etc...)
+ * [ ] Create Web.Api controllers
+ * [ ] QueryTokenBuilder
+ * [ ] FilterBuilder
+ * [ ] SearchControl
+  *  [ ] Pagination
+  *  [ ] Add/remove/rename columns
+  *  [ ] Column/row styling
+ * [ ] CountSearchControl
 
 * [ ] Signum.Utilities in TS as we need it
-  * [ ] LINQ stuff (groupBy, distinct, etc..)
-  * [ ] translation, to ago string, etc...
-  * [ ] string extensions
+ * [ ] LINQ stuff (groupBy, distinct, etc..)
+ * [ ] translation, to ago string, etc...
+ * [ ] string extensions
 
 ### Extensions:  
 * [ ] Authorization
-  * [ ] Login / Remember password / etc..
-  * [ ] Admin rules
+ * [ ] Login / Remember password / etc..
+ * [ ] Admin rules
 * [ ] Disconnected
 * [ ] Isolation
 * [ ] Charting
-  * [ ] ChartRequest
-  * [ ] UserChart
-  * [ ] ChartScript
+ * [ ] ChartRequest
+ * [ ] UserChart
+ * [ ] ChartScript
 * [ ] UserQueries
 * [ ] Dashboard
-  * [ ] GridRepater
-  * [ ] Dashboard edit
-  * [ ] Dashboard view
+ * [ ] GridRepater
+ * [ ] Dashboard edit
+ * [ ] Dashboard view
 * [ ] Omnibox
 * [ ] Map
 * [ ] Excel
 * [ ] Cache
 * [ ] Profiler
 * [ ] Files
-  * [ ] FileLine
+ * [ ] FileLine
 * [ ] Processes
 * [ ] Scheduler
 * [ ] Word
@@ -97,10 +168,10 @@ Here are the foreseen tasks:
 * [ ] Notes
 * [ ] Alerts
 * [ ] Translations
-  * [ ] Code Translations View / Sync
-  * [ ] Entity Translation View / Sync
+ * [ ] Code Translations View / Sync
+ * [ ] Entity Translation View / Sync
 * [ ] Help
 * [ ] Selenium React Test
-  * [ ] Lines
-  * [ ] Operations
-  * [ ] SearchControl
+ * [ ] Lines
+ * [ ] Operations
+ * [ ] SearchControl
