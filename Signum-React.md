@@ -62,6 +62,11 @@ Here are the foreseen tasks:
     *  [ ] Column/row styling
   * [ ] CountSearchControl
 
+* [ ] Signum.Utilities in TS as we need it
+  * [ ] LINQ stuff (groupBy, distinct, etc..)
+  * [ ] translation, to ago string, etc...
+  * [ ] string extensions
+
 ### Extensions:  
 * [ ] Authorization
   * [ ] Login / Remember password / etc..
