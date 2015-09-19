@@ -10,16 +10,85 @@ What we like about React:
 
 React promotes a unidirectional model -> view binding and then use old-school events to update the model and redraw the control. This is efficient because only the virtual DOM is re-drawn (fast) and then compared with the real DOM (slow) to apply the minimal changes possible. 
 
-In order to tell  
+The default way in order to tell React when the view has changed is to use [`setState`](https://facebook.github.io/react/docs/component-api.html#setstate) and primitive types. This will work for many cases but not for binding big entity graphs. Fortunately `forceUpdate` is also available for this options.  
 
-Here are the tasks for creating a new UI for Signum Framework based in React.
+Moving to react is going to take some work. Any help will be appreciated. 
 
-After seeing 
+Here are the foreseen tasks:
 
-Framework:
+### Framework:
 
+* [x] Create entity proxies in Typescript using T4
+   * [ ] Consider splitting files per namespace instead of assembly
+* [ ] Serialize/deserialize entities in JSON using Json.Net
+   * [ ] Mappings needed?
 
+* [ ] Expose entities metadata to TypeScript (Types, Translations, UI Permissions)
+  * [ ] Web.Api controllers
+  * [ ] TypeScript classes
+* [x] TypeContext and EntityComponent
+  * [ ] Solution for ViewOverrides
+* [ ] EntityLines
+   * [ ] ValueLine
+   * [ ] EntityLine
+   * [ ] EntityCombo
+   * [ ] EntityList
+   * [ ] EntityStrip
+   * [ ] EntityRepeater
+   * [ ] EntityCheckBoxList
 
+* [ ] Operations
+   * [ ] Construct
+   * [ ] ConstructFrom
+   * [ ] ConstructFromMany
+   * [ ] Exceute
+   * [ ] Delete
 
-Extensions:  
+* [ ] DynamicQueries
+  * [ ] TypeScript definitions (FindOptions, ResultTable, QueryToken, etc...)
+  * [ ] Create Web.Api controllers
+  * [ ] QueryTokenBuilder
+  * [ ] FilterBuilder
+  * [ ] SearchControl
+    *  [ ] Pagination
+    *  [ ] Add/remove/rename columns
+    *  [ ] Column/row styling
+  * [ ] CountSearchControl
 
+### Extensions:  
+* [ ] Authorization
+  * [ ] Login / Remember password / etc..
+  * [ ] Admin rules
+* [ ] Disconnected
+* [ ] Isolation
+* [ ] Charting
+  * [ ] ChartRequest
+  * [ ] UserChart
+  * [ ] ChartScript
+* [ ] UserQueries
+* [ ] Dashboard
+  * [ ] GridRepater
+  * [ ] Dashboard edit
+  * [ ] Dashboard view
+* [ ] Omnibox
+* [ ] Map
+* [ ] Excel
+* [ ] Cache
+* [ ] Profiler
+* [ ] Files
+  * [ ] FileLine
+* [ ] Processes
+* [ ] Scheduler
+* [ ] Word
+* [ ] Mailing
+* [ ] SM
+* [ ] Notes
+* [ ] Alerts
+* [ ] Translations
+  * [ ] Code Translations View / Sync
+  * [ ] Entity Translation View / Sync
+* [ ] Help
+* [ ] Selenium React Test
+  * [ ] Lines
+  * [ ] Operations
+  * [ ] SearchControl
