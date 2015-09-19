@@ -42,6 +42,8 @@ Here are the foreseen tasks:
    * [ ] EntityRepeater
    * [ ] EntityCheckBoxList
 
+* [ ] Tabs
+
 * [ ] Operations
    * [ ] Construct
    * [ ] ConstructFrom
