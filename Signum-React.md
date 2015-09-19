@@ -95,71 +95,66 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 ### Framework:
 
 * [x] Create entity proxies in Typescript using T4
- * [ ] Consider splitting files per namespace instead of assembly
+  * [ ] Consider splitting files per namespace instead of assembly
 * [ ] Serialize/deserialize entities in JSON using Json.Net
- * [ ] Mappings needed?
-
+  * [ ] Mappings needed?
 * [ ] Expose entities metadata to TypeScript (Types, Translations, UI Permissions)
- * [ ] Web.Api controllers
- * [ ] TypeScript classes
+  * [ ] Web.Api controllers
+  * [ ] TypeScript classes
 * [x] TypeContext and EntityComponent
- * [ ] Solution for ViewOverrides
+  * [ ] Solution for ViewOverrides
 * [ ] EntityLines
- * [ ] ValueLine
- * [ ] EntityLine
- * [ ] EntityCombo
- * [ ] EntityList
- * [ ] EntityStrip
- * [ ] EntityRepeater
- * [ ] EntityCheckBoxList
-
+  * [ ] ValueLine
+  * [ ] EntityLine
+  * [ ] EntityCombo
+  * [ ] EntityList
+  * [ ] EntityStrip
+  * [ ] EntityRepeater
+  * [ ] EntityCheckBoxList
 * [ ] Tabs
-
 * [ ] Operations
- * [ ] Construct
- * [ ] ConstructFrom
- * [ ] ConstructFromMany
- * [ ] Exceute
- * [ ] Delete
-
+  * [ ] Construct
+  * [ ] ConstructFrom
+  * [ ] ConstructFromMany
+  * [ ] Exceute
+  * [ ] Delete
 * [ ] DynamicQueries
- * [ ] TypeScript definitions (FindOptions, ResultTable, QueryToken, etc...)
- * [ ] Create Web.Api controllers
- * [ ] QueryTokenBuilder
- * [ ] FilterBuilder
- * [ ] SearchControl
-  *  [ ] Pagination
-  *  [ ] Add/remove/rename columns
-  *  [ ] Column/row styling
- * [ ] CountSearchControl
-
+  * [ ] TypeScript definitions (FindOptions, ResultTable, QueryToken, etc...)
+  * [ ] Create Web.Api controllers
+  * [ ] QueryTokenBuilder
+  * [ ] FilterBuilder
+  * [ ] SearchControl
+    *  [ ] Pagination
+    *  [ ] Add/remove/rename columns
+    *  [ ] Column/row styling
+  * [ ] CountSearchControl
 * [ ] Signum.Utilities in TS as we need it
- * [ ] LINQ stuff (groupBy, distinct, etc..)
- * [ ] translation, to ago string, etc...
- * [ ] string extensions
+  * [ ] LINQ stuff (groupBy, distinct, etc..)
+  * [ ] translation, to ago string, etc...
+  * [ ] string extensions
 
 ### Extensions:  
 * [ ] Authorization
- * [ ] Login / Remember password / etc..
- * [ ] Admin rules
+  * [ ] Login / Remember password / etc..
+  * [ ] Admin rules
 * [ ] Disconnected
 * [ ] Isolation
 * [ ] Charting
- * [ ] ChartRequest
- * [ ] UserChart
- * [ ] ChartScript
+  * [ ] ChartRequest
+  * [ ] UserChart
+  * [ ] ChartScript
 * [ ] UserQueries
 * [ ] Dashboard
- * [ ] GridRepater
- * [ ] Dashboard edit
- * [ ] Dashboard view
+  * [ ] GridRepater
+  * [ ] Dashboard edit
+  * [ ] Dashboard view
 * [ ] Omnibox
 * [ ] Map
 * [ ] Excel
 * [ ] Cache
 * [ ] Profiler
 * [ ] Files
- * [ ] FileLine
+  * [ ] FileLine
 * [ ] Processes
 * [ ] Scheduler
 * [ ] Word
@@ -168,10 +163,10 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [ ] Notes
 * [ ] Alerts
 * [ ] Translations
- * [ ] Code Translations View / Sync
- * [ ] Entity Translation View / Sync
+  * [ ] Code Translations View / Sync
+  * [ ] Entity Translation View / Sync
 * [ ] Help
 * [ ] Selenium React Test
- * [ ] Lines
- * [ ] Operations
- * [ ] SearchControl
+  * [ ] Lines
+  * [ ] Operations
+  * [ ] SearchControl
