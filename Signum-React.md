@@ -92,7 +92,7 @@ export class Exception extends EntityComponent<Basics.ExceptionEntity> {
 
 ## TODO
 
-At least for me, it's clear that the new UI with react is the way forward, but re-implementing everything is not going to be easy. _Any help will be appreciated_ :smiley: 
+At least for me, it's clear that the new UI with react is the way forward, but re-implementing everything is not going to be easy. __Any help will be appreciated__ :smiley: 
 
 ### Framework:
 
