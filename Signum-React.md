@@ -1,21 +1,23 @@
 # Signum React
 
-The future (or present?) of web development is _Single Page Applications_ and **React**, from Facebook, looks like the most promising alternative. 
+The future (or present?) of web development is **Single Page Applications**, and **React**, from Facebook, looks like the most promising alternative. 
 
-What I like about SPA: 
+What I like about SPA in general: 
 * Fast and fluid UI
-* Client code is more understandable, because you're sending (JSON) entities back and forth, not pieces of HTML. 
+* Client code is more understandable, because you're sending (JSON) entities back and forth, not pieces of HTML. This will make it easier to *get out of the box*.  
 
 What I like about React: 
-
 * It's small an unopinionated, reducing the surface of conflict with Signum Framework. 
 * There are less things to learn because the templating engine is Javascript. It's also super-expressive since the updates are just re-draws.
 * Using TypeScript 1.6 and JSX support even the view <-> model bindings are strongly typed, this is a killer feature that sets react apart from any other UI framework (Angular, Aurelia... WPF).
 * Can be rendered in the server as well, important for SEO for public catalogs etc... 
- 
+
+## Challenges
 React promotes a unidirectional model-to-view binding and then use old-school events to update the model and redraw the control. This is efficient because only the virtual DOM is re-drawn (fast) and then compared with the real DOM (slow) to apply the minimal changes possible. 
 
 The default way in order to tell React when the view has changed is to use [`setState`](https://facebook.github.io/react/docs/component-api.html#setstate) and primitive types. This will work for many cases but not for binding big entity graphs. Fortunately `forceUpdate` is also available for this options.  
+
+Also, TypeScript 1.6 is released and while the compiler support for JSX is good, the VS tooling lacks some polishing. They are [working on it](https://github.com/Microsoft/TypeScript/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3A%22TypeScript+1.8%22+JSX) so should be solved before Signum.React is ready.
 
 ## Early Example
 
@@ -88,7 +90,7 @@ export class Exception extends EntityComponent<Basics.ExceptionEntity> {
 }
 ```
 
-## Remaining tasks
+## TODO
 
 At least for me, it's clear that the new UI with react is the way forward, but re-implementing everything is not going to be easy. Any help will be appreciated :smiley: 
 
@@ -98,6 +100,7 @@ At least for me, it's clear that the new UI with react is the way forward, but r
   * [ ] Consider splitting files per namespace instead of assembly
 * [ ] Serialize/deserialize entities in JSON using Json.Net
   * [ ] Mappings needed?
+* [ ] Investigate Web.Api session. 
 * [ ] Expose entities metadata to TypeScript (Types, Translations, UI Permissions)
   * [ ] Web.Api controllers
   * [ ] TypeScript classes
