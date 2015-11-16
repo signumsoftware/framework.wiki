@@ -97,13 +97,13 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 ### Framework:
 
 * [x] Create entity proxies in Typescript using T4
-  * [ ] Consider splitting files per namespace instead of assembly
-* [ ] Serialize/deserialize entities in JSON using Json.Net
+  * [X] Consider splitting files per namespace instead of assembly --> NO
+* [80% ] Serialize/deserialize entities in JSON using Json.Net
   * [ ] Mappings needed?
-* [ ] Investigate Web.Api session. 
-* [ ] Expose entities metadata to TypeScript (Types, Translations, UI Permissions)
-  * [ ] Web.Api controllers
-  * [ ] TypeScript classes
+* [x] Investigate Web.Api session. 
+* [X] Expose entities metadata to TypeScript (Types, Translations, UI Permissions)
+  * [X] Web.Api controllers
+  * [X] TypeScript classes
 * [x] TypeContext and EntityComponent
   * [ ] Solution for ViewOverrides
 * [ ] EntityLines
