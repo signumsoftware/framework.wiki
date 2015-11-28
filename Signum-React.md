@@ -12,6 +12,10 @@ What I like about React:
 * Using TypeScript 1.6 and JSX support even the view <-> model bindings are strongly typed, this is a killer feature that sets react apart from any other UI framework (Angular, Aurelia... WPF).
 * Can be rendered in the server as well, important for SEO for public catalogs etc... 
 
+## Solution
+
+The key of the *invention* is to replicate automatically most of the vocabulary expressed in the Entities assemblies (Entity properties, operations, messages, query names, etc...) so that when writing react components and interaction workflows in typescript you feel at home. The experience could be even better than in XAML, since JSX in Typescript is a powerful strongly typed language, better than XAML. 
+
 Links to the base technologies:
 
 * https://github.com/Microsoft/TypeScript/wiki/JSX
