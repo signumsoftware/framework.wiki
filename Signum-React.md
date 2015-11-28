@@ -12,6 +12,21 @@ What I like about React:
 * Using TypeScript 1.6 and JSX support even the view <-> model bindings are strongly typed, this is a killer feature that sets react apart from any other UI framework (Angular, Aurelia... WPF).
 * Can be rendered in the server as well, important for SEO for public catalogs etc... 
 
+Links to the base technologies:
+
+* https://github.com/Microsoft/TypeScript/wiki/JSX
+* https://facebook.github.io/react/
+* https://react-bootstrap.github.io
+* https://github.com/rackt/react-router
+* https://jquense.github.io/react-widgets/docs/#/
+* http://momentjs.com
+
+And polyfils:
+
+* https://github.com/github/fetch
+* https://github.com/jakearchibald/es6-promise
+
+
 ## Challenges
 React promotes a unidirectional model-to-view binding and then use old-school events to update the model and redraw the control. This is efficient because only the virtual DOM is re-drawn (fast) and then compared with the real DOM (slow) to apply the minimal changes possible. 
 
