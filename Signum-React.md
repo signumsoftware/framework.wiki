@@ -126,14 +126,13 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [x] TypeContext and EntityComponent
   * [ ] Solution for ViewOverrides
 * [ ] EntityLines
-  * [ ] ValueLine
-  * [ ] EntityLine
+  * [60%] ValueLine
+  * [80%] EntityLine
   * [ ] EntityCombo
   * [ ] EntityList
   * [ ] EntityStrip
   * [ ] EntityRepeater
   * [ ] EntityCheckBoxList
-* [ ] Tabs
 * [ ] Operations
   * [ ] Construct
   * [ ] ConstructFrom
@@ -141,23 +140,23 @@ At least for me, it's clear that the new UI with react is the way forward, but r
   * [ ] Exceute
   * [ ] Delete
 * [ ] DynamicQueries
-  * [ ] TypeScript definitions (FindOptions, ResultTable, QueryToken, etc...)
-  * [ ] Create Web.Api controllers
-  * [ ] QueryTokenBuilder
-  * [ ] FilterBuilder
-  * [ ] SearchControl
-    *  [ ] Pagination
-    *  [ ] Add/remove/rename columns
-    *  [ ] Column/row styling
+  * [X] TypeScript definitions (FindOptions, ResultTable, QueryToken, etc...)
+  * [X] Create Web.Api controllers
+  * [50%] QueryTokenBuilder
+  * [X] FilterBuilder
+  * [X] SearchControl
+    *  [X] Pagination
+    *  [X] Add/remove/rename columns
+    *  [50%] Column/row styling
   * [ ] CountSearchControl
 * [ ] Signum.Utilities in TS as we need it
-  * [ ] LINQ stuff (groupBy, distinct, etc..)
-  * [ ] translation, to ago string, etc...
-  * [ ] string extensions
+  * [X] LINQ stuff (groupBy, distinct, etc..)
+  * [X] translation, to ago string, etc...
+  * [X] string extensions
 
 ### Extensions:  
 * [ ] Authorization
-  * [ ] Login / Remember password / etc..
+  * [X] Login / Remember password / etc..
   * [ ] Admin rules
 * [ ] Disconnected
 * [ ] Isolation
