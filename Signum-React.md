@@ -117,42 +117,44 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 
 * [x] Create entity proxies in Typescript using T4
   * [X] Consider splitting files per namespace instead of assembly --> NO
-* [80% ] Serialize/deserialize entities in JSON using Json.Net
-  * [ ] Mappings needed?
+* [X] Serialize/deserialize entities in JSON using Json.Net
+  * [X] Mappings needed?
 * [x] Investigate Web.Api session. 
 * [X] Expose entities metadata to TypeScript (Types, Translations, UI Permissions)
   * [X] Web.Api controllers
   * [X] TypeScript classes
 * [x] TypeContext and EntityComponent
-  * [ ] Solution for ViewOverrides
-* [ ] EntityLines
-  * [60%] ValueLine
-  * [80%] EntityLine
-  * [ ] EntityCombo
-  * [ ] EntityList
+  * [x] Solution for ViewOverrides
+* [x] EntityLines
+  * [x] ValueLine
+  * [x] EntityLine
+  * [ ] EntityDetail
+  * [x] EntityCombo
+  * [x] EntityList
   * [ ] EntityStrip
   * [ ] EntityRepeater
   * [ ] EntityCheckBoxList
-* [ ] Operations
-  * [ ] Construct
-  * [ ] ConstructFrom
-  * [ ] ConstructFromMany
-  * [ ] Exceute
-  * [ ] Delete
+* [x] Operations
+  * [x] Construct
+  * [x] ConstructFrom
+  * [x] ConstructFromMany
+  * [x] Exceute
+  * [x] Delete
 * [ ] DynamicQueries
   * [X] TypeScript definitions (FindOptions, ResultTable, QueryToken, etc...)
   * [X] Create Web.Api controllers
-  * [50%] QueryTokenBuilder
+  * [x] QueryTokenBuilder
   * [X] FilterBuilder
   * [X] SearchControl
     *  [X] Pagination
     *  [X] Add/remove/rename columns
-    *  [50%] Column/row styling
+    *  [x] Column/row styling
   * [ ] CountSearchControl
-* [ ] Signum.Utilities in TS as we need it
+* [x] Signum.Utilities in TS as we need it
   * [X] LINQ stuff (groupBy, distinct, etc..)
   * [X] translation, to ago string, etc...
   * [X] string extensions
+* [x] Code Generation
 
 ### Extensions:  
 * [ ] Authorization
