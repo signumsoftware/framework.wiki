@@ -182,7 +182,7 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [ ] Scheduler
 * [ ] Word
 * [ ] Mailing
-* [ ] SM
+* [ ] SMS
 * [ ] Notes
 * [ ] Alerts
 * [ ] Translations
