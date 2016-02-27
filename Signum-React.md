@@ -166,7 +166,7 @@ At least for me, it's clear that the new UI with react is the way forward, but r
   * [ ] ChartRequest
   * [ ] UserChart
   * [ ] ChartScript
-* [ ] UserQueries
+* [x] UserQueries
 * [ ] Dashboard
   * [ ] GridRepater
   * [ ] Dashboard edit
