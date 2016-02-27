@@ -128,19 +128,19 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [x] EntityLines
   * [x] ValueLine
   * [x] EntityLine
-  * [ ] EntityDetail
+  * [x] EntityDetail
   * [x] EntityCombo
   * [x] EntityList
-  * [ ] EntityStrip
-  * [ ] EntityRepeater
-  * [ ] EntityCheckBoxList
+  * [x] EntityStrip
+  * [x] EntityRepeater
+  * [x] EntityCheckBoxList
 * [x] Operations
   * [x] Construct
   * [x] ConstructFrom
   * [x] ConstructFromMany
   * [x] Exceute
   * [x] Delete
-* [ ] DynamicQueries
+* [x] DynamicQueries
   * [X] TypeScript definitions (FindOptions, ResultTable, QueryToken, etc...)
   * [X] Create Web.Api controllers
   * [x] QueryTokenBuilder
