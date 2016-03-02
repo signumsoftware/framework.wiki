@@ -149,7 +149,7 @@ At least for me, it's clear that the new UI with react is the way forward, but r
     *  [X] Pagination
     *  [X] Add/remove/rename columns
     *  [x] Column/row styling
-  * [ ] CountSearchControl
+  * [x] CountSearchControl
 * [x] Signum.Utilities in TS as we need it
   * [X] LINQ stuff (groupBy, distinct, etc..)
   * [X] translation, to ago string, etc...
@@ -162,7 +162,7 @@ At least for me, it's clear that the new UI with react is the way forward, but r
   * [ ] Admin rules
 * [ ] Disconnected
 * [ ] Isolation
-* [ ] Charting
+* [x] Charting
   * [ ] ChartRequest
   * [ ] UserChart
   * [ ] ChartScript
@@ -171,7 +171,7 @@ At least for me, it's clear that the new UI with react is the way forward, but r
   * [ ] GridRepater
   * [ ] Dashboard edit
   * [ ] Dashboard view
-* [ ] Omnibox
+* [x] Omnibox
 * [ ] Map
 * [ ] Excel
 * [ ] Cache
