@@ -200,4 +200,5 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * Install Node.js v4: https://nodejs.org/en/
 * Install webpack: `npm install webpack --global`
 * Integrate webpack with visual studio: https://github.com/webpack/docs/wiki/Usage-with-Visual-Studio
+** Remember `[ ] Use Output window`
 
