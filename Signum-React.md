@@ -163,9 +163,9 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [ ] Disconnected
 * [ ] Isolation
 * [x] Charting
-  * [ ] ChartRequest
-  * [ ] UserChart
-  * [ ] ChartScript
+  * [x] ChartRequest
+  * [x] UserChart
+  * [x] ChartScript
 * [x] UserQueries
 * [ ] Dashboard
   * [ ] GridRepater
@@ -176,8 +176,8 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [ ] Excel
 * [ ] Cache
 * [ ] Profiler
-* [ ] Files
-  * [ ] FileLine
+* [x] Files
+  * [x] FileLine
 * [ ] Processes
 * [ ] Scheduler
 * [ ] Word
