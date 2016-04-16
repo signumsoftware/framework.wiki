@@ -160,8 +160,6 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [ ] Authorization
   * [X] Login / Remember password / etc..
   * [ ] Admin rules
-* [ ] Disconnected *(posponed)*
-* [ ] Isolation *(posponed)*
 * [x] Charting
   * [x] ChartRequest
   * [x] UserChart
@@ -184,18 +182,21 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [ ] Scheduler
 * [ ] Word
 * [ ] Mailing
-* [ ] SMS *(posponed)*
-* [ ] Notes *(posponed)*
-* [ ] Alerts *(posponed)*
 * [ ] Translations
   * [ ] Code Translations View / Sync
   * [ ] Entity Translation View / Sync
-* [ ] Help *(posponed)*
 * [ ] Selenium React Test
   * [ ] Lines
   * [ ] Operations
   * [ ] SearchControl
 
+Extensions Posponed
+* [ ] Help *(posponed)*
+* [ ] SMS *(posponed)*
+* [ ] Notes *(posponed)*
+* [ ] Alerts *(posponed)*
+* [ ] Disconnected *(posponed)*
+* [ ] Isolation *(posponed)*
 
 ## Installation
 * Install typescript 1.8: https://www.microsoft.com/en-us/download/details.aspx?id=48593
