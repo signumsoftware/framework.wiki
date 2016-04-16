@@ -190,13 +190,13 @@ At least for me, it's clear that the new UI with react is the way forward, but r
   * [ ] Operations
   * [ ] SearchControl
 
-Extensions Posponed
-* [ ] Help *(posponed)*
-* [ ] SMS *(posponed)*
-* [ ] Notes *(posponed)*
-* [ ] Alerts *(posponed)*
-* [ ] Disconnected *(posponed)*
-* [ ] Isolation *(posponed)*
+## Extensions Posponed / On Demand
+* [ ] Help
+* [ ] SMS
+* [ ] Notes
+* [ ] Alerts
+* [ ] Disconnected
+* [ ] Isolation
 
 ## Installation
 * Install typescript 1.8: https://www.microsoft.com/en-us/download/details.aspx?id=48593
