@@ -190,7 +190,7 @@ At least for me, it's clear that the new UI with react is the way forward, but r
   * [ ] Operations
   * [ ] SearchControl
 
-## Extensions Posponed / On Demand
+### Extensions *Posponed / On Demand*
 * [ ] Help
 * [ ] SMS
 * [ ] Notes
