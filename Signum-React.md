@@ -170,7 +170,7 @@ At least for me, it's clear that the new UI with react is the way forward, but r
   * [x] Dashboard edit
   * [x] Dashboard view
 * [x] Omnibox
-* [ ] Map
+* [x] Map
   * [x] Schema
   * [x] Operations
 * [ ] Excel
