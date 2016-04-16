@@ -160,8 +160,8 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [ ] Authorization
   * [X] Login / Remember password / etc..
   * [ ] Admin rules
-* [ ] Disconnected
-* [ ] Isolation
+* [ ] Disconnected (posponed)
+* [ ] Isolation (posponed)
 * [x] Charting
   * [x] ChartRequest
   * [x] UserChart
