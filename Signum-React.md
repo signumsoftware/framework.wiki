@@ -184,13 +184,13 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [ ] Scheduler
 * [ ] Word
 * [ ] Mailing
-* [ ] SMS
-* [ ] Notes
-* [ ] Alerts
+* [ ] SMS (posponed)
+* [ ] Notes (posponed)
+* [ ] Alerts (posponed)
 * [ ] Translations
   * [ ] Code Translations View / Sync
   * [ ] Entity Translation View / Sync
-* [ ] Help
+* [ ] Help (posponed)
 * [ ] Selenium React Test
   * [ ] Lines
   * [ ] Operations
@@ -203,4 +203,3 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * Install webpack: `npm install webpack --global`
 * Integrate webpack with visual studio: https://github.com/webpack/docs/wiki/Usage-with-Visual-Studio
   * Remember `[ ] Use Output window`
-
