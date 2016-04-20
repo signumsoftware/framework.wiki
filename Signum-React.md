@@ -174,12 +174,12 @@ At least for me, it's clear that the new UI with react is the way forward, but r
   * [x] Schema
   * [x] Operations
 * [ ] Excel
-* [ ] Cache
+* [x] Cache
 * [ ] Profiler
 * [x] Files
   * [x] FileLine
-* [ ] Processes
-* [ ] Scheduler
+* [x] Processes
+* [x] Scheduler
 * [ ] Word
 * [ ] Mailing
 * [ ] Translations
