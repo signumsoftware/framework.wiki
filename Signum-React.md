@@ -159,6 +159,7 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 ### Extensions:  
 * [ ] Authorization
   * [X] Login / Remember password / etc..
+  * [50%] Extension points
   * [ ] Admin rules
 * [x] Charting
   * [x] ChartRequest
@@ -182,6 +183,11 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [x] Scheduler
 * [ ] Word
 * [ ] Mailing
+  * [ ] Templates
+  * [50%] Messages
+  * [x] Async email sender
+  * [x] Pop3
+  * [ ] Newsletter
 * [ ] Translations
   * [ ] Code Translations View / Sync
   * [ ] Entity Translation View / Sync
