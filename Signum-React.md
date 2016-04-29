@@ -210,3 +210,24 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * Install webpack: `npm install webpack --global`
 * Integrate webpack with visual studio: https://github.com/webpack/docs/wiki/Usage-with-Visual-Studio
   * Remember to **un**check `[ ] Use Output window` 
+
+
+## Cheat Sheet
+
+| c#	                                     | Typescript
+|:-------------------------------------------|:---------------------------------------
+| `enum OrderState {  Ordered, Cancelled }`  | `type OrderState = "Ordered" | "Cancelled"`
+| `class OrderEntity extends Entity`	     | `interface OrderEntity exends Entity`
+| `OrderEntity o;`	                     | `var o : OrderEntity;`
+| `o.OrderNumber`	                     | `o.orderNumber`              
+| `o.ToString()`                             | `getToString(o)`
+| `o.GetType() == typeof(OrderEntity)`	     | `o.Type == OrderEntity.TypeName`
+| `o.State = OrderState.Ordered`	     | `o.state = "Ordered"`
+| `o.TotalAmount.ToString("0.0")`	     | `numbro(o.totalAmount).format("0.0")`
+| `o.CreationDate = DateTime.Now`	     | `o.creationDate = moment().format()`
+| `@Html.ValueLine(ctx, o =>o.CreationDate)` | `<ValueLine ctx={ctx.subCtx(o=>o.creationDate)} />`
+| `OrderState.Ordered.NiceToString()`	     | `OrderState.niceName("Ordered")`
+| `typeof(OrderEntity).NiceName()`	     | `OrderEntity.niceName()`
+| `OrderMessage.Please.NiceToString()`	     | `OrderMessage.Please.niceToString()`
+
+
