@@ -230,4 +230,52 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 | `typeof(OrderEntity).NiceName()`	     | `OrderEntity.niceName()`
 | `OrderMessage.Please.NiceToString()`	     | `OrderMessage.Please.niceToString()`
 
+## Webpack + MSBuild (TeamCity)
 
+Include this in YourApp.React.csproj in order to make it work in TeamCity.
+
+You'll also need to instal node in the TeamCity server
+
+```XML
+<UsingTask TaskName="SignumTSGenerator" AssemblyFile="..\Framework\Signum.TSGenerator\Binaries\Signum.TSGenerator.dll" />
+  <Target Name="GenerateSignumTS">
+    <SignumTSGenerator References="@(ReferencePath)" />
+  </Target>
+  <PropertyGroup>
+    <CompileTypeScriptDependsOn>
+      GenerateSignumTS;
+      $(CompileTypeScriptDependsOn);
+    </CompileTypeScriptDependsOn>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' != 'Debug|AnyCPU'">
+    <TypeScriptCompileBlocked>true</TypeScriptCompileBlocked>
+    <CompileDependsOn>
+      $(CompileDependsOn);
+      WebPackBuild;
+    </CompileDependsOn>
+  </PropertyGroup>
+  <Target Name="WebPackBuild" DependsOnTargets="CompileTypeScript">
+    <Exec Command="npm install" />
+    <Exec Command="webpack" />
+  </Target>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' != 'Debug|AnyCPU'">
+    <CopyAllFilesToSingleFolderForPackageDependsOn>
+      $(CopyAllFilesToSingleFolderForPackageDependsOn);
+      CollectWebpackOutput;
+    </CopyAllFilesToSingleFolderForPackageDependsOn>
+    <CopyAllFilesToSingleFolderForMsdeployDependsOn>
+      $(CopyAllFilesToSingleFolderForMsdeployDependsOn);
+      CollectWebpackOutput;
+    </CopyAllFilesToSingleFolderForMsdeployDependsOn>
+  </PropertyGroup>
+  <Target Name="CollectWebpackOutput">
+    <ItemGroup>
+      <_CustomFiles Include="dist\**\*" />
+      <FilesForPackagingFromProject Include="%(_CustomFiles.Identity)">
+        <DestinationRelativePath>dist\%(RecursiveDir)%(Filename)%(Extension)</DestinationRelativePath>
+      </FilesForPackagingFromProject>
+    </ItemGroup>
+    <Message Text="CollectWebpackOutput list: %(_CustomFiles.Identity)" />
+  </Target>
+</Project>
+```
