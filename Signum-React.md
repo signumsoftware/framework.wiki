@@ -225,7 +225,7 @@ Here a list of the current issues that need improvement:
 | c#	                                     | Typescript
 |:-------------------------------------------|:---------------------------------------
 | `enum OrderState {  Ordered, Cancelled }`  | `type OrderState = "Ordered" | "Cancelled"`
-| `class OrderEntity extends Entity`	     | `interface OrderEntity exends Entity`
+| `class OrderEntity : Entity`	     | `interface OrderEntity exends Entity`
 | `OrderEntity o;`	                     | `var o : OrderEntity;`
 | `o.OrderNumber`	                     | `o.orderNumber`              
 | `o.ToString()`                             | `getToString(o)`
