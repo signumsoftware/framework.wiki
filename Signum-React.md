@@ -238,6 +238,10 @@ Here a list of the current issues that need improvement:
 | `typeof(OrderEntity).NiceName()`	     | `OrderEntity.niceName()`
 | `OrderMessage.Please.NiceToString()`	     | `OrderMessage.Please.niceToString()`
 
+## Style Guide
+
+We're using https://github.com/Khan/style-guides/blob/master/style/react.md
+
 ## Webpack + MSBuild (TeamCity)
 
 Include this in YourApp.React.csproj in order to make it work in TeamCity.
