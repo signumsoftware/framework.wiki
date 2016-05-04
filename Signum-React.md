@@ -204,6 +204,14 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [ ] Disconnected
 * [ ] Isolation
 
+## Current Issues
+
+Here a list of the current issues that need improvement: 
+
+* Webpack is WAY too slow, specially in watch mode (maybe 20s for large apps)
+* `EntityComponent<T>` / `EntityComponentWithState<T>` is a dead end whenever you need state or new properties, should be just a `React.Component<{ctx : TypeContext<T>}, void>`.
+* React-router `baseUrl` is a hack. Implement one using `~/appLocalUrl` syntax as in ASP.Net
+  
 ## Installation
 * Install typescript 1.8: https://www.microsoft.com/en-us/download/details.aspx?id=48593
 * Install Node.js v4: https://nodejs.org/en/
