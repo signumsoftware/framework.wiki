@@ -157,10 +157,10 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [x] Code Generation
 
 ### Extensions:  
-* [ ] Authorization
+* [x] Authorization
   * [X] Login / Remember password / etc..
-  * [50%] Extension points
-  * [ ] Admin rules
+  * [x] Extension points
+  * [x] Admin rules
 * [x] Charting
   * [x] ChartRequest
   * [x] UserChart
@@ -174,14 +174,14 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [x] Map
   * [x] Schema
   * [x] Operations
-* [ ] Excel
+* [x] Excel
 * [x] Cache
 * [ ] Profiler
 * [x] Files
   * [x] FileLine
 * [x] Processes
 * [x] Scheduler
-* [ ] Word
+* [x] Word
 * [ ] Mailing
   * [ ] Templates
   * [50%] Messages
