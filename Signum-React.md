@@ -176,7 +176,7 @@ At least for me, it's clear that the new UI with react is the way forward, but r
   * [x] Operations
 * [x] Excel
 * [x] Cache
-* [ ] Profiler
+* [x] Profiler
 * [x] Files
   * [x] FileLine
 * [x] Processes
@@ -191,9 +191,9 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 * [ ] Translations
   * [ ] Code Translations View / Sync
   * [ ] Entity Translation View / Sync
-* [ ] Selenium React Test
-  * [ ] Lines
-  * [ ] Operations
+* [x] Selenium React Test
+  * [x] Lines
+  * [x] Operations
   * [ ] SearchControl
 
 ### Extensions *Posponed / On Demand*
@@ -208,9 +208,10 @@ At least for me, it's clear that the new UI with react is the way forward, but r
 
 Here a list of the current issues that need improvement: 
 
-* Webpack is WAY too slow, specially in watch mode (maybe 20s for large apps)
-* `EntityComponent<T>` / `EntityComponentWithState<T>` is a dead end whenever you need state or new properties, should be just a `React.Component<{ctx : TypeContext<T>}, void>`.
-* React-router `baseUrl` is a hack. Implement one using `~/appLocalUrl` syntax as in ASP.Net
+* [ ] Webpack is WAY too slow, specially in watch mode (maybe 20s for large apps)
+* [x] Webpack watch mode is unreliable in VS
+* [x] `EntityComponent<T>` / `EntityComponentWithState<T>` is a dead end whenever you need state or new properties, should be just a `React.Component<{ctx : TypeContext<T>}, void>`.
+* [x] React-router `baseUrl` is a hack. Implement one using `~/appLocalUrl` syntax as in ASP.Net
   
 ## Installation
 * Install typescript 1.8: https://www.microsoft.com/en-us/download/details.aspx?id=48593
