@@ -188,13 +188,13 @@ At least for me, it's clear that the new UI with react is the way forward, but r
   * [x] Async email sender
   * [x] Pop3
   * [ ] Newsletter
-* [ ] Translations
-  * [ ] Code Translations View / Sync
-  * [ ] Entity Translation View / Sync
+* [x] Translations
+  * [x] Code Translations View / Sync
+  * [x] Entity Translation View / Sync
 * [x] Selenium React Test
   * [x] Lines
   * [x] Operations
-  * [ ] SearchControl
+  * [x] SearchControl
 
 ### Extensions *Posponed / On Demand*
 * [ ] Help
