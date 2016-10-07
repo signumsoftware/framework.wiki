@@ -214,7 +214,7 @@ Here a list of the current issues that need improvement:
 * [x] React-router `baseUrl` is a hack. Implement one using `~/appLocalUrl` syntax as in ASP.Net
   
 ## Installation
-* Install typescript 1.8: https://www.microsoft.com/en-us/download/details.aspx?id=48593
+* Install typescript 2.0: https://www.microsoft.com/en-us/download/details.aspx?id=48593
 * Install Node.js v6: https://nodejs.org/en/
 * Install webpack: `npm install webpack --global`
 * Integrate webpack with visual studio: https://github.com/webpack/docs/wiki/Usage-with-Visual-Studio
