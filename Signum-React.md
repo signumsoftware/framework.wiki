@@ -217,8 +217,8 @@ Here a list of the current issues that need improvement:
 * Install typescript 2.0: https://www.microsoft.com/en-us/download/details.aspx?id=48593
 * Install Node.js v6: https://nodejs.org/en/
 * Install webpack: `npm install webpack --global`
-* Integrate webpack with visual studio: https://github.com/webpack/docs/wiki/Usage-with-Visual-Studio
-  * Remember to **un**check `[ ] Use Output window` 
+* Install NPM Task Runner: https://marketplace.visualstudio.com/items?itemName=MadsKristensen.NPMTaskRunner
+* Teach Visual Studio to use the latest Node.js: https://ryanhayes.net/synchronize-node-js-install-version-with-visual-studio-2015/
 
 
 ## Cheat Sheet
@@ -269,7 +269,7 @@ You'll also need to instal node in the TeamCity server
   </PropertyGroup>
   <Target Name="WebPackBuild" DependsOnTargets="CompileTypeScript">
     <Exec Command="npm install" />
-    <Exec Command="webpack" />
+    <Exec Command="npm run build" />
   </Target>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' != 'Debug|AnyCPU'">
     <CopyAllFilesToSingleFolderForPackageDependsOn>
